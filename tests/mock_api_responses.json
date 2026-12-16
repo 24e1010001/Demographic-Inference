@@ -1,71 +1,59 @@
 [
   {
-    "user_id": "USR_001_NORMAL",
+    "user_id": "USR_001_VIP",
+    "window_days": 30,
     "behavior_metrics": {
-      "visit_freq": 15,
-      "interaction_depth": 6.2,
-      "spending_range": "high",
-      "cart_abandon_rate": 0.12
+      "visit_freq": 18,
+      "interaction_depth": 7.5,
+      "spending_range": 4500000,
+      "cart_abandon_rate": 0.10
     },
     "clustering": {
       "kmeans_cluster": 0,
       "dbscan_cluster": 0,
       "is_outlier": false
     },
-    "demographic_inference": {
-      "inferred_gender": "F",
-      "gender_prob": 0.74,
-      "inferred_age_group": "25_34",
-      "age_prob": 0.61,
-      "inferred_adm1_pcode": "VN701",
-      "adm1_name_vi": "Hồ Chí Minh",
-      "location_prob": 0.58
+    "business_segment": {
+      "segment_label": "Khách chi tiêu cao",
+      "recommended_action": "Gửi ưu đãi VIP & tích điểm hạng cao"
     }
   },
   {
-    "user_id": "USR_002_HUE_STUDENT",
+    "user_id": "USR_002_ABANDON",
+    "window_days": 30,
     "behavior_metrics": {
-      "visit_freq": 8,
-      "interaction_depth": 3.8,
-      "spending_range": "low",
-      "cart_abandon_rate": 0.45
+      "visit_freq": 12,
+      "interaction_depth": 5.2,
+      "spending_range": 850000,
+      "cart_abandon_rate": 0.82
     },
     "clustering": {
-      "kmeans_cluster": 2,
+      "kmeans_cluster": 1,
       "dbscan_cluster": 1,
       "is_outlier": false
     },
-    "demographic_inference": {
-      "inferred_gender": "M",
-      "gender_prob": 0.65,
-      "inferred_age_group": "15_24",
-      "age_prob": 0.72,
-      "inferred_adm1_pcode": "VN411",
-      "adm1_name_vi": "Thừa Thiên Huế",
-      "location_prob": 0.49
+    "business_segment": {
+      "segment_label": "Khách hay bỏ giỏ hàng",
+      "recommended_action": "Gửi thông báo nhắc mua kèm mã freeship"
     }
   },
   {
-    "user_id": "USR_003_DBSCAN_OUTLIER",
+    "user_id": "USR_003_LOW_ENGAGE",
+    "window_days": 30,
     "behavior_metrics": {
-      "visit_freq": 95,
-      "interaction_depth": 0.4,
-      "spending_range": "zero",
-      "cart_abandon_rate": 0.98
+      "visit_freq": 2,
+      "interaction_depth": 1.1,
+      "spending_range": 150000,
+      "cart_abandon_rate": 0.30
     },
     "clustering": {
-      "kmeans_cluster": 3,
+      "kmeans_cluster": 2,
       "dbscan_cluster": -1,
       "is_outlier": true
     },
-    "demographic_inference": {
-      "inferred_gender": "M",
-      "gender_prob": 0.51,
-      "inferred_age_group": "15_24",
-      "age_prob": 0.35,
-      "inferred_adm1_pcode": "VN101",
-      "adm1_name_vi": "Hà Nội",
-      "location_prob": 0.31
+    "business_segment": {
+      "segment_label": "Khách ít tương tác",
+      "recommended_action": "Gửi voucher kích hoạt lại tài khoản"
     }
   }
 ]
