@@ -3,9 +3,9 @@
     "user_id": "USR_001_VIP",
     "window_days": 30,
     "behavior_metrics": {
-      "visit_freq": 18,
+      "access_freq": 18,
       "interaction_depth": 7.5,
-      "spending_range": 4500000,
+      "spending_amplitude": 4.5,
       "cart_abandon_rate": 0.10
     },
     "clustering": {
@@ -16,15 +16,25 @@
     "business_segment": {
       "segment_label": "Khách chi tiêu cao",
       "recommended_action": "Gửi ưu đãi VIP & tích điểm hạng cao"
+    },
+    "demographic_inference": {
+      "age_group": "25_34",
+      "gender": "F",
+      "region": "Major_City",
+      "probabilities": {
+        "age_group": {"15_24": 0.18, "25_34": 0.62, "35_54": 0.17, "55_plus": 0.03},
+        "gender": {"M": 0.35, "F": 0.65},
+        "region": {"Major_City": 0.78, "Province": 0.22}
+      }
     }
   },
   {
     "user_id": "USR_002_ABANDON",
     "window_days": 30,
     "behavior_metrics": {
-      "visit_freq": 12,
+      "access_freq": 12,
       "interaction_depth": 5.2,
-      "spending_range": 850000,
+      "spending_amplitude": 1.8,
       "cart_abandon_rate": 0.82
     },
     "clustering": {
@@ -35,15 +45,25 @@
     "business_segment": {
       "segment_label": "Khách hay bỏ giỏ hàng",
       "recommended_action": "Gửi thông báo nhắc mua kèm mã freeship"
+    },
+    "demographic_inference": {
+      "age_group": "15_24",
+      "gender": "M",
+      "region": "Province",
+      "probabilities": {
+        "age_group": {"15_24": 0.65, "25_34": 0.25, "35_54": 0.08, "55_plus": 0.02},
+        "gender": {"M": 0.60, "F": 0.40},
+        "region": {"Major_City": 0.31, "Province": 0.69}
+      }
     }
   },
   {
     "user_id": "USR_003_LOW_ENGAGE",
     "window_days": 30,
     "behavior_metrics": {
-      "visit_freq": 2,
+      "access_freq": 2,
       "interaction_depth": 1.1,
-      "spending_range": 150000,
+      "spending_amplitude": 0.5,
       "cart_abandon_rate": 0.30
     },
     "clustering": {
@@ -54,6 +74,16 @@
     "business_segment": {
       "segment_label": "Khách ít tương tác",
       "recommended_action": "Gửi voucher kích hoạt lại tài khoản"
+    },
+    "demographic_inference": {
+      "age_group": "55_plus",
+      "gender": "M",
+      "region": "Province",
+      "probabilities": {
+        "age_group": {"15_24": 0.05, "25_34": 0.10, "35_54": 0.30, "55_plus": 0.55},
+        "gender": {"M": 0.58, "F": 0.42},
+        "region": {"Major_City": 0.25, "Province": 0.75}
+      }
     }
   }
 ]
