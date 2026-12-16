@@ -11,11 +11,12 @@ def load_reference():
 def validate_prediction_payload(payload: dict) -> list[str]:
     """
     Kiểm tra tính hợp lệ của JSON trả về từ Backend API / AI Model
-    so với chuẩn dữ liệu COD-PS Việt Nam 2024.
+    so với chuẩn dữ liệu COD-PS Việt Nam 2024 và phân khúc tuổi của nhóm AI.
     """
     ref = load_reference()
     valid_pcodes = set(ref["provinces"].keys())
-    valid_ages = set(ref["metadata"]["valid_age_groups"])
+    # Khớp với 4 phân khúc độ tuổi tiêu dùng trong demographic_enference.ipynb
+    valid_ages = {"15_24", "25_34", "35_54", "55_plus"}
     valid_genders = set(ref["metadata"]["valid_genders"])
     errors = []
 
@@ -46,7 +47,7 @@ def validate_prediction_payload(payload: dict) -> list[str]:
 
     age_group = demo.get("inferred_age_group")
     if age_group not in valid_ages:
-        errors.append(f"inferred_age_group '{age_group}' không khớp 17 nhóm tuổi COD-PS")
+        errors.append(f"inferred_age_group '{age_group}' không khớp 4 phân khúc tuổi tiêu dùng {valid_ages}")
 
     pcode = demo.get("inferred_adm1_pcode")
     if pcode not in valid_pcodes:
