@@ -1,0 +1,133 @@
+
+# PROJECT PROPOSAL
+## Demographic Inference – Suy luận ngược nhân khẩu học bằng AI
+
+## 1. Giới thiệu dự án
+
+Dự án hướng đến xây dựng một hệ thống ứng dụng trí tuệ nhân tạo (AI) để phân tích hành vi khách hàng, phân nhóm khách hàng dựa trên dữ liệu thực tế và nghiên cứu khả năng suy luận đặc điểm nhân khẩu học từ các mẫu hành vi.
+
+Thay vì chỉ phân nhóm khách hàng dựa trên tuổi, giới tính hoặc khu vực, hệ thống tập trung khai thác các đặc trưng như tần suất truy cập, mức độ tương tác, giá trị chi tiêu và tỷ lệ bỏ giỏ hàng.
+
+## 2. Mục tiêu dự án
+
+- Thu thập và xử lý dữ liệu khách hàng.
+- Trích xuất các đặc trưng hành vi.
+- Phân nhóm khách hàng bằng các thuật toán Machine Learning.
+- Xây dựng mô hình suy luận nhân khẩu học từ dữ liệu có nhãn phù hợp.
+- Đánh giá và so sánh hiệu quả các mô hình.
+- Xây dựng giao diện trực quan hóa kết quả.
+- Nghiên cứu khả năng cập nhật nhóm khi hành vi khách hàng thay đổi.
+
+## 3. Phạm vi chức năng
+
+### 3.1. Data Collection
+Thu thập dữ liệu hành vi khách hàng và dữ liệu tham chiếu nhân khẩu học.
+
+### 3.2. Data Preprocessing
+Làm sạch dữ liệu, xử lý giá trị thiếu, dữ liệu trùng lặp và chuẩn hóa dữ liệu.
+
+### 3.3. Feature Engineering
+Trích xuất các đặc trưng phục vụ phân tích hành vi khách hàng.
+
+### 3.4. Behavioral Clustering
+Triển khai và so sánh các thuật toán K-Means và DBSCAN để phân nhóm khách hàng.
+
+### 3.5. Demographic Inference
+Nghiên cứu và xây dựng mô hình dự đoán đặc điểm nhân khẩu học bằng dữ liệu huấn luyện có nhãn phù hợp.
+
+### 3.6. Model Evaluation
+Đánh giá kết quả phân cụm và mô hình dự đoán bằng các chỉ số phù hợp.
+
+### 3.7. Dashboard
+Xây dựng giao diện hiển thị dữ liệu, nhóm khách hàng và kết quả dự đoán.
+
+### 3.8. Dynamic Update
+Nghiên cứu cơ chế cập nhật nhóm khách hàng khi dữ liệu hành vi mới được ghi nhận.
+
+## 4. Nguồn dữ liệu dự kiến
+
+### 4.1. Dữ liệu hành vi khách hàng
+Dùng để trích xuất đặc trưng và thực hiện phân cụm khách hàng.
+
+### 4.2. Dữ liệu nhân khẩu học có nhãn
+Dùng để huấn luyện và đánh giá mô hình suy luận nhân khẩu học, tùy thuộc vào khả năng thu thập dữ liệu hợp lệ.
+
+### 4.3. HDX COD-PS Viet Nam 2024
+Nguồn dữ liệu tham chiếu dân số Việt Nam, gồm thông tin phân bố theo độ tuổi, giới tính và đơn vị hành chính.
+
+Nguồn: https://data.humdata.org/dataset/cod-ps-vnm
+
+Lưu ý: Dữ liệu HDX là thống kê dân số tổng hợp, không phải dữ liệu hành vi hoặc hồ sơ nhân khẩu học của từng khách hàng. Vì vậy, dữ liệu này được sử dụng làm nguồn tham chiếu, không dùng trực tiếp làm nhãn huấn luyện cá nhân.
+
+## 5. Công nghệ dự kiến
+
+| Thành phần | Công nghệ |
+|---|---|
+| Ngôn ngữ | Python |
+| Xử lý dữ liệu | Pandas, NumPy |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow hoặc PyTorch (nếu cần) |
+| Backend | FastAPI |
+| Frontend | Streamlit |
+| Database | SQLite hoặc PostgreSQL |
+| Quản lý mã nguồn | Git, GitHub |
+
+## 6. Kiến trúc hệ thống dự kiến
+
+Data Sources
+    |
+    v
+Data Processing
+    |
+    v
+Feature Engineering
+    |
+    +----------------------+
+    |                      |
+    v                      v
+Behavioral Clustering   Demographic Inference
+    |                      |
+    +----------+-----------+
+               |
+               v
+         Backend API
+               |
+               v
+           Database
+               |
+               v
+          Dashboard
+
+## 7. Phân chia module dự kiến
+
+| Module | Người phụ trách |
+|---|---|
+| Project Management và Data Collection | Trần Quốc Bảo |
+| System Analysis và Integration | Nguyễn Hoàng Anh |
+| Feature Engineering và Clustering | Trần Hữu Phong |
+| Demographic Inference | Trần Hữu Khánh Hưng |
+| Backend và Database | Nguyễn Đắc Huy |
+| Frontend và Testing | Phan Phước Yến Thi |
+
+## 8. Kết quả dự kiến
+
+- Bộ dữ liệu được xử lý và chuẩn hóa.
+- Các module phân cụm khách hàng.
+- Mô hình suy luận nhân khẩu học có kết quả đánh giá.
+- Backend và cơ sở dữ liệu.
+- Dashboard trực quan hóa.
+- Hệ thống demo có thể chạy thử nghiệm.
+- Tài liệu hướng dẫn và báo cáo dự án.
+
+## 9. Các vấn đề cần thống nhất
+
+- Dataset hành vi khách hàng sử dụng.
+- Nguồn dữ liệu nhân khẩu học có nhãn.
+- Phạm vi đặc điểm nhân khẩu học cần suy luận.
+- Công nghệ chính thức của từng module.
+- Định dạng dữ liệu đầu vào và đầu ra.
+- Tiêu chí đánh giá và nghiệm thu.
+
+## 10. Trạng thái dự án
+
+Đây là bản đề xuất và định hướng ban đầu. Các chức năng, công nghệ và phân công sẽ được điều chỉnh sau khi nhóm thống nhất yêu cầu với người hướng dẫn.
