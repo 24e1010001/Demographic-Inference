@@ -1,0 +1,71 @@
+[
+  {
+    "user_id": "USR_001_NORMAL",
+    "behavior_metrics": {
+      "visit_freq": 15,
+      "interaction_depth": 6.2,
+      "spending_range": "high",
+      "cart_abandon_rate": 0.12
+    },
+    "clustering": {
+      "kmeans_cluster": 0,
+      "dbscan_cluster": 0,
+      "is_outlier": false
+    },
+    "demographic_inference": {
+      "inferred_gender": "F",
+      "gender_prob": 0.74,
+      "inferred_age_group": "25_34",
+      "age_prob": 0.61,
+      "inferred_adm1_pcode": "VN701",
+      "adm1_name_vi": "Hồ Chí Minh",
+      "location_prob": 0.58
+    }
+  },
+  {
+    "user_id": "USR_002_HUE_STUDENT",
+    "behavior_metrics": {
+      "visit_freq": 8,
+      "interaction_depth": 3.8,
+      "spending_range": "low",
+      "cart_abandon_rate": 0.45
+    },
+    "clustering": {
+      "kmeans_cluster": 2,
+      "dbscan_cluster": 1,
+      "is_outlier": false
+    },
+    "demographic_inference": {
+      "inferred_gender": "M",
+      "gender_prob": 0.65,
+      "inferred_age_group": "15_24",
+      "age_prob": 0.72,
+      "inferred_adm1_pcode": "VN411",
+      "adm1_name_vi": "Thừa Thiên Huế",
+      "location_prob": 0.49
+    }
+  },
+  {
+    "user_id": "USR_003_DBSCAN_OUTLIER",
+    "behavior_metrics": {
+      "visit_freq": 95,
+      "interaction_depth": 0.4,
+      "spending_range": "zero",
+      "cart_abandon_rate": 0.98
+    },
+    "clustering": {
+      "kmeans_cluster": 3,
+      "dbscan_cluster": -1,
+      "is_outlier": true
+    },
+    "demographic_inference": {
+      "inferred_gender": "M",
+      "gender_prob": 0.51,
+      "inferred_age_group": "15_24",
+      "age_prob": 0.35,
+      "inferred_adm1_pcode": "VN101",
+      "adm1_name_vi": "Hà Nội",
+      "location_prob": 0.31
+    }
+  }
+]
